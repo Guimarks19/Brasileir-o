@@ -29,7 +29,7 @@
       "matchday": 37,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-11-27T20:20:15Z",
+      "lastUpdated": "2026-11-28T20:20:14Z",
       "homeTeam": {
         "id": 1772,
         "name": "Chapecoense AF",
@@ -95,7 +95,7 @@
       "matchday": 37,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-11-27T20:20:15Z",
+      "lastUpdated": "2026-11-28T20:20:14Z",
       "homeTeam": {
         "id": 1776,
         "name": "São Paulo FC",
@@ -161,7 +161,7 @@
       "matchday": 37,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-11-28T04:25:09Z",
+      "lastUpdated": "2026-11-28T20:20:14Z",
       "homeTeam": {
         "id": 1765,
         "name": "Fluminense FC",
@@ -227,7 +227,7 @@
       "matchday": 37,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-11-29T00:43:23Z",
+      "lastUpdated": "2026-11-29T02:06:38Z",
       "homeTeam": {
         "id": 1770,
         "name": "Botafogo FR",
@@ -250,8 +250,8 @@
           "away": 1
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         }
       },
       "odds": {
@@ -293,7 +293,7 @@
       "matchday": 37,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-11-27T20:20:15Z",
+      "lastUpdated": "2026-11-28T20:20:14Z",
       "homeTeam": {
         "id": 4241,
         "name": "Coritiba FBC",
@@ -352,7 +352,7 @@
       "matchday": 37,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-11-27T20:20:15Z",
+      "lastUpdated": "2026-11-28T20:20:14Z",
       "homeTeam": {
         "id": 1782,
         "name": "EC Vitória",
@@ -411,7 +411,7 @@
       "matchday": 37,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-11-27T20:20:15Z",
+      "lastUpdated": "2026-11-28T20:20:14Z",
       "homeTeam": {
         "id": 1779,
         "name": "SC Corinthians Paulista",
@@ -470,7 +470,7 @@
       "matchday": 37,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-11-27T20:20:15Z",
+      "lastUpdated": "2026-11-28T20:20:14Z",
       "homeTeam": {
         "id": 6684,
         "name": "SC Internacional",
@@ -529,7 +529,7 @@
       "matchday": 37,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-11-27T20:20:15Z",
+      "lastUpdated": "2026-11-28T20:20:14Z",
       "homeTeam": {
         "id": 4364,
         "name": "Mirassol FC",
@@ -588,7 +588,7 @@
       "matchday": 37,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-11-28T01:32:04Z",
+      "lastUpdated": "2026-11-28T20:20:14Z",
       "homeTeam": {
         "id": 1766,
         "name": "CA Mineiro",
@@ -649,7 +649,7 @@
       "matchday": 37,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-11-27T20:20:15Z",
+      "lastUpdated": "2026-11-28T20:20:14Z",
       "homeTeam": {
         "id": 4241,
         "name": "Coritiba FBC",
@@ -708,7 +708,7 @@
       "matchday": 37,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-11-27T20:20:15Z",
+      "lastUpdated": "2026-11-28T20:20:14Z",
       "homeTeam": {
         "id": 1782,
         "name": "EC Vitória",
@@ -767,7 +767,7 @@
       "matchday": 37,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-11-27T20:20:15Z",
+      "lastUpdated": "2026-11-28T20:20:14Z",
       "homeTeam": {
         "id": 1779,
         "name": "SC Corinthians Paulista",
@@ -826,7 +826,7 @@
       "matchday": 37,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-11-27T20:20:15Z",
+      "lastUpdated": "2026-11-28T20:20:14Z",
       "homeTeam": {
         "id": 6684,
         "name": "SC Internacional",
@@ -885,7 +885,7 @@
       "matchday": 37,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-11-27T20:20:15Z",
+      "lastUpdated": "2026-11-28T20:20:14Z",
       "homeTeam": {
         "id": 4364,
         "name": "Mirassol FC",
@@ -944,7 +944,7 @@
       "matchday": 37,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-11-28T01:32:04Z",
+      "lastUpdated": "2026-11-28T20:20:14Z",
       "homeTeam": {
         "id": 1766,
         "name": "CA Mineiro",
@@ -1003,7 +1003,7 @@
       "matchday": 38,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-11-28T01:32:05Z",
+      "lastUpdated": "2026-11-28T20:20:14Z",
       "homeTeam": {
         "id": 1768,
         "name": "CA Paranaense",
@@ -1062,7 +1062,7 @@
       "matchday": 38,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-11-27T20:20:15Z",
+      "lastUpdated": "2026-11-28T20:20:14Z",
       "homeTeam": {
         "id": 1777,
         "name": "EC Bahia",
@@ -1096,6 +1096,6 @@
     }
   ],
   "estatisticasPosJogo": {},
-  "atualizadoEm": "2026-11-29T00:45:02.561Z",
+  "atualizadoEm": "2026-11-29T08:19:28.032Z",
   "origem": "static-json"
 }

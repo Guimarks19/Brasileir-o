@@ -138,8 +138,8 @@
           "draw": 12,
           "lost": 10,
           "points": 57,
-          "goalsFor": 51,
-          "goalsAgainst": 46,
+          "goalsFor": 52,
+          "goalsAgainst": 47,
           "goalDifference": 5
         },
         {
@@ -290,8 +290,8 @@
           "draw": 10,
           "lost": 16,
           "points": 43,
-          "goalsFor": 47,
-          "goalsAgainst": 59,
+          "goalsFor": 48,
+          "goalsAgainst": 60,
           "goalDifference": -12
         },
         {
@@ -411,6 +411,6 @@
       ]
     }
   ],
-  "atualizadoEm": "2026-11-29T00:45:02.561Z",
+  "atualizadoEm": "2026-11-29T08:19:28.032Z",
   "origem": "static-json"
 }
