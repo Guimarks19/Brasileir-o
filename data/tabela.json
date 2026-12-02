@@ -19,7 +19,7 @@
     "id": 2474,
     "startDate": "2026-01-28",
     "endDate": "2026-12-02",
-    "currentMatchday": 37,
+    "currentMatchday": 38,
     "winner": null
   },
   "standings": [
@@ -411,6 +411,6 @@
       ]
     }
   ],
-  "atualizadoEm": "2026-12-01T06:36:53.709Z",
+  "atualizadoEm": "2026-12-02T03:59:39.502Z",
   "origem": "static-json"
 }
