@@ -297,11 +297,11 @@
         {
           "position": 15,
           "team": {
-            "id": 1767,
-            "name": "Grêmio FBPA",
-            "shortName": "Grêmio",
-            "tla": "FBP",
-            "crest": "https://crests.football-data.org/1767.png"
+            "id": 4364,
+            "name": "Mirassol FC",
+            "shortName": "Mirassol",
+            "tla": "MIR",
+            "crest": "https://crests.football-data.org/4364.png"
           },
           "playedGames": 38,
           "form": null,
@@ -314,13 +314,13 @@
           "goalDifference": -8
         },
         {
-          "position": 15,
+          "position": 16,
           "team": {
-            "id": 4364,
-            "name": "Mirassol FC",
-            "shortName": "Mirassol",
-            "tla": "MIR",
-            "crest": "https://crests.football-data.org/4364.png"
+            "id": 1767,
+            "name": "Grêmio FBPA",
+            "shortName": "Grêmio",
+            "tla": "FBP",
+            "crest": "https://crests.football-data.org/1767.png"
           },
           "playedGames": 38,
           "form": null,
@@ -411,6 +411,6 @@
       ]
     }
   ],
-  "atualizadoEm": "2026-12-03T03:38:52.042Z",
+  "atualizadoEm": "2026-12-04T04:59:02.922Z",
   "origem": "static-json"
 }
