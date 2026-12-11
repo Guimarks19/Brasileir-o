@@ -29,7 +29,7 @@
       "matchday": 38,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-10T00:20:31Z",
+      "lastUpdated": "2026-12-11T00:20:34Z",
       "homeTeam": {
         "id": 1768,
         "name": "CA Paranaense",
@@ -95,7 +95,7 @@
       "matchday": 38,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-10T00:20:31Z",
+      "lastUpdated": "2026-12-11T00:20:34Z",
       "homeTeam": {
         "id": 1777,
         "name": "EC Bahia",
@@ -161,7 +161,7 @@
       "matchday": 38,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-10T00:20:31Z",
+      "lastUpdated": "2026-12-11T00:20:34Z",
       "homeTeam": {
         "id": 4286,
         "name": "RB Bragantino",
@@ -227,7 +227,7 @@
       "matchday": 38,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-10T00:20:31Z",
+      "lastUpdated": "2026-12-11T00:20:34Z",
       "homeTeam": {
         "id": 1771,
         "name": "Cruzeiro EC",
@@ -293,7 +293,7 @@
       "matchday": 38,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-10T00:20:31Z",
+      "lastUpdated": "2026-12-11T00:20:34Z",
       "homeTeam": {
         "id": 1783,
         "name": "CR Flamengo",
@@ -359,7 +359,7 @@
       "matchday": 38,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-10T00:20:31Z",
+      "lastUpdated": "2026-12-11T00:20:34Z",
       "homeTeam": {
         "id": 1767,
         "name": "Grêmio FBPA",
@@ -425,7 +425,7 @@
       "matchday": 38,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-10T00:20:31Z",
+      "lastUpdated": "2026-12-11T00:20:34Z",
       "homeTeam": {
         "id": 1769,
         "name": "SE Palmeiras",
@@ -484,7 +484,7 @@
       "matchday": 38,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-10T00:20:31Z",
+      "lastUpdated": "2026-12-11T00:20:34Z",
       "homeTeam": {
         "id": 4287,
         "name": "Clube do Remo",
@@ -550,7 +550,7 @@
       "matchday": 38,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-10T00:20:31Z",
+      "lastUpdated": "2026-12-11T00:20:34Z",
       "homeTeam": {
         "id": 6685,
         "name": "Santos FC",
@@ -616,7 +616,7 @@
       "matchday": 38,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-10T00:20:31Z",
+      "lastUpdated": "2026-12-11T00:20:34Z",
       "homeTeam": {
         "id": 1780,
         "name": "CR Vasco da Gama",
@@ -658,6 +658,6 @@
   ],
   "proximos": [],
   "estatisticasPosJogo": {},
-  "atualizadoEm": "2026-12-11T04:09:52.304Z",
+  "atualizadoEm": "2026-12-11T21:13:33.674Z",
   "origem": "static-json"
 }
